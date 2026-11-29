@@ -56,5 +56,6 @@
         "type": "downloadBootstrapper"
       }
     }
-  }
+  },
+  "mainBinaryName": "CS2Craft"
 }

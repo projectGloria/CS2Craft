@@ -3,7 +3,7 @@ name = "cs2-craft"
 version = "0.4.1"
 description = "A personal Counter-Strike 2 cosmetics catalog"
 edition = "2021"
-default-run = "cs2-craft"
+default-run = "CS2Craft"
 
 [lib]
 name = "cs2_craft_lib"
@@ -39,3 +39,6 @@ strsim = "0.11"
 opt-level = 3
 strip = true
 
+[[bin]]
+name = "CS2Craft"
+path = "src/main.rs"

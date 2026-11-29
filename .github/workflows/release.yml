@@ -47,11 +47,11 @@ jobs:
           $out = 'app-dist'
           Remove-Item $out -Recurse -Force -ErrorAction SilentlyContinue
           New-Item -ItemType Directory -Force "$out/resources/licenses", "$out/resources/viewer" | Out-Null
-          Copy-Item src-tauri/target/release/cs2-craft.exe $out
+          Copy-Item src-tauri/target/release/CS2Craft.exe $out
           Copy-Item src-tauri/resources/catalog.json, src-tauri/resources/color-corrections.json "$out/resources"
           Copy-Item src-tauri/resources/licenses/* "$out/resources/licenses"
           Copy-Item src-tauri/resources/viewer/* "$out/resources/viewer"
-          foreach ($f in 'cs2-craft.exe', 'resources/viewer/node.exe', 'resources/viewer/Source2Viewer-CLI.exe', 'resources/catalog.json') {
+          foreach ($f in 'CS2Craft.exe', 'resources/viewer/node.exe', 'resources/viewer/Source2Viewer-CLI.exe', 'resources/catalog.json') {
             if (-not (Test-Path "$out/$f")) { throw "missing $f in app-dist" }
           }
 
